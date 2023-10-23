@@ -1,0 +1,1 @@
+This repository serves as a space for experimenting with ggplot in R. It contains various scripts and examples demonstrating the capabilities of ggplot for data visualization.
